@@ -1,4 +1,4 @@
-[Return Home](https://github.com/fly-sorter/flySorter-back-end-v2/wiki)
+[Home](https://github.com/fly-sorter/flySorter-back-end-v2/wiki) / Database
 
 ### Models
 [Entity Relationship Diagram](https://www.lucidchart.com/invitations/accept/9b5d3705-0d1a-46f9-83cc-21555adb3fe9)
