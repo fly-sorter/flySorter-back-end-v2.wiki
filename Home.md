@@ -1,7 +1,7 @@
 # Database Models
 
 ### ERD
-https://www.lucidchart.com/invitations/accept/9b5d3705-0d1a-46f9-83cc-21555adb3fe9
+[Entity Relationship Diagram](https://www.lucidchart.com/invitations/accept/9b5d3705-0d1a-46f9-83cc-21555adb3fe9)
 
 ### Reference schemas
 This is an overview of the SQL schemas for the FlySorter project populated with dummy data. 
