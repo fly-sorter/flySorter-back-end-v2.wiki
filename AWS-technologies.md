@@ -1,5 +1,7 @@
 [Home](https://github.com/fly-sorter/flySorter-back-end-v2/wiki) / AWS technologies
 
+## AWS Technologies
+
 This section provides an overview of the AWS technologies used for the FlySorter project. Each individual section describes how we implemented the technology, the functionality of it and how the technologies communicate with one another.
 
 - [AWS Lambda](#AWS-lambda)
